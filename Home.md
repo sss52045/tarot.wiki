@@ -1,1 +1,1 @@
-Welcome to the tarot wiki!
+本页面尝试告诉所有人塔罗牌的含义。
